@@ -45,7 +45,7 @@ Project-related issues must be tracked via issue trackers assigned to the {forge
 
 That is, the issue trackers associated with the project's GitLab and GitHub repositories must be used for all issues related to the open source project.
 
-Commmitters must engage in the Eclipse Foundation's Intellectual Property Due Diligence Process ::
+Committers must engage in the Eclipse Foundation's Intellectual Property Due Diligence Process ::
 
 Project committers are required to engage in our xref:ip[Intellectual Property Due Diligence Process] to vet the licence compatibility of the third-party content that the project leverages. Due diligence must be complete before any content is included in a xref:release[release].
 
