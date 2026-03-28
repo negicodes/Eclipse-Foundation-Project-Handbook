@@ -20,6 +20,26 @@ image:https://eclipse.org/projects/services/status.php?id=technology.dash[link=h
 
 This repository contains the sources for the Eclipse Project Handbook. All content is represented in Asciidoc format and Asciidoctor is used to render the content into HTML, PDF, and EPUB formats. Note that the documents are all rendered complete (i.e. images and other resources are embedded).
 
+
+== Setup Instructions
+
+1. Install Java (JDK 11+)
+2. Install Apache Maven
+3. Ensure that Maven is available in your system PATH
+4. Clone the repository
+
+== Build Instructions
+
+To build the project, run:
+
+----
+mvn clean install
+----
+
+== Output
+
+Artifacts are generated in the `target/` directory.
+
 The official website of the Eclipse Project Handbook is: https://www.eclipse.org/projects/handbook/
 
 The CONTRIBUTING.md file contains information regarding how to contribute to this project.
